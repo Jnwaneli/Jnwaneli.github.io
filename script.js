@@ -364,6 +364,40 @@ function fitIntroName() {
   }
 }
 
+function updateResearchCard() {
+  const card = document.querySelector('.research-card');
+  if (!card) return;
+
+  const visualLabels = card.querySelectorAll('.research-visual span');
+  ['DMDN', '~90% faster', 'OA 0.982', 'Wireless ML'].forEach((label, index) => {
+    if (visualLabels[index]) visualLabels[index].textContent = label;
+  });
+
+  const title = card.querySelector('h3');
+  const description = card.querySelector('.project-body > p:not(.project-type)');
+  const tags = card.querySelector('.tags');
+  const privateNote = card.querySelector('.private-note');
+
+  if (title) title.textContent = 'Deep Mixture Density Networks for Wireless Channel Modeling';
+  if (description) {
+    description.textContent = 'First-author research evaluating distance-range compression and robustness in deep mixture density networks for synthetic Nakagami-m wireless channels. Compressing the modeled range from 10–300 m to 297–303 m reduced observed training time from about 22 minutes to 2 minutes while increasing aggregate OA from 0.971 to 0.982.';
+  }
+
+  if (tags) {
+    tags.innerHTML = '<li>Python</li><li>TensorFlow</li><li>DMDN</li><li>Wireless ML</li>';
+  }
+
+  if (privateNote) {
+    const repositoryLink = document.createElement('a');
+    repositoryLink.className = 'repo-link';
+    repositoryLink.href = 'https://github.com/Jnwaneli/research-work';
+    repositoryLink.target = '_blank';
+    repositoryLink.rel = 'noreferrer';
+    repositoryLink.innerHTML = 'Research repository <span aria-hidden="true">↗</span>';
+    privateNote.replaceWith(repositoryLink);
+  }
+}
+
 function makeProjectCardsClickable() {
   document.querySelectorAll('.project-card').forEach((card) => {
     const repositoryLink = card.querySelector('.repo-link');
@@ -420,6 +454,7 @@ function enterPortfolio({ instant = false } = {}) {
 createPcbBackground();
 buildLetterIntro();
 fitIntroName();
+updateResearchCard();
 makeProjectCardsClickable();
 
 window.requestAnimationFrame(fitIntroName);
