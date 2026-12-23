@@ -23,6 +23,16 @@
       filter: none !important;
       -webkit-filter: none !important;
     }
+    .timeline .incoming-cummins { border-top: 1px solid rgba(218, 41, 28, .6); }
+    .cummins-entry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 250px); align-items: center; gap: 1.5rem; }
+    .timeline .cummins-company { color: #f0b3ad; font-weight: 600; }
+    .cummins-media { margin: 0; min-width: 0; }
+    .cummins-media a { display: block; overflow: hidden; border: 1px solid var(--line-strong); background: #080808; }
+    .cummins-media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; transition: transform .35s ease; }
+    .cummins-media a:hover img, .cummins-media a:focus-visible img { transform: scale(1.04); }
+    .cummins-media figcaption { margin-top: .4rem; color: var(--muted); font-size: .72rem; }
+    @media (max-width: 760px) { .cummins-entry { grid-template-columns: minmax(0, 1fr); gap: 1rem; } .cummins-media { max-width: 320px; } }
+    @media (prefers-reduced-motion: reduce) { .cummins-media img { transition: none; } .cummins-media a:hover img, .cummins-media a:focus-visible img { transform: none; } }
   </style>
   <link rel="stylesheet" href="styles.css?v=20260804-3" />
   <script src="script.js?v=20260822-5" defer></script>
@@ -116,7 +126,7 @@
               <strong>Joshua Nwaneli</strong>
               <span>B.S. Computer Engineering · Oral Roberts University · GPA 3.86</span>
               <span>Incoming M.S. Computer Engineering · Virginia Tech</span>
-              <span>Open to U.S. engineering internships</span>
+              <span>Incoming Embedded SWE Intern · Cummins · Summer 2027</span>
             </div>
           </aside>
         </div>
@@ -236,6 +246,23 @@
             <div><p class="eyebrow">Background</p><h2>Experience</h2></div>
           </div>
           <div class="timeline">
+            <article class="incoming-cummins">
+              <span>May — Aug 2027 · Incoming</span>
+              <div class="cummins-entry">
+                <div class="cummins-copy">
+                  <h3>Incoming Embedded Software Engineering Intern</h3>
+                  <p class="cummins-company">Cummins Inc. · Columbus, Indiana</p>
+                  <p>Embedded Software Automation &amp; Product Assurance · Software Architecture and Infrastructure.</p>
+                  <p>Starting May 24, 2027, with a focus on embedded software automation, testing, validation, and software quality.</p>
+                </div>
+                <figure class="cummins-media">
+                  <a href="https://www.cummins.com/parts-and-service/digital-products-and-services/over-the-air-programming" target="_blank" rel="noopener noreferrer" aria-label="Learn about the Cummins Acumen connected engine technology">
+                    <img src="https://www.cummins.com/sites/default/files/styles/scroll_jack_image/public/2024-05/acumen-engine.jpg?h=bf453d12&amp;itok=wRbQCM5s" alt="Cummins red engine with Acumen connected computing technology" loading="lazy" decoding="async" />
+                  </a>
+                  <figcaption>Image: Cummins Inc. · Acumen technology</figcaption>
+                </figure>
+              </div>
+            </article>
             <article><span>Jan 2027 — Expected 2028</span><div><h3>M.S. Computer Engineering</h3><p>Virginia Tech</p><p>Incoming graduate student focused on embedded systems, firmware, computer systems, and hardware/software integration.</p></div></article>
             <article><span>Sep 2024 — Present</span><div><h3>Research Assistant</h3><p>Oral Roberts University</p><p>Deep-learning experiments, validation, troubleshooting, technical figures, documentation, Linux, SLURM, and HPC workflows.</p></div></article>
             <article><span>Sep 2024 — Present</span><div><h3>Teaching Assistant</h3><p>Oral Roberts University</p><p>Support instruction and assessment for physics and engineering courses through technical review and clear feedback.</p></div></article>
