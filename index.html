@@ -26,10 +26,11 @@
     .timeline .incoming-cummins { border-top: 1px solid rgba(218, 41, 28, .6); }
     .experience-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem; }
     .timeline .cummins-company { color: #f0b3ad; font-weight: 600; }
-    .experience-logo { display: grid; place-items: center; width: 128px; height: 112px; padding: 14px; box-sizing: border-box; background: #fff; border-radius: 4px; justify-self: end; }
-    .experience-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .experience-logo { position: relative; display: block; width: 112px; height: 112px; padding: 0; box-sizing: border-box; background: #fff; border-radius: 6px; justify-self: end; overflow: hidden; }
+    .experience-logo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; }
+    .experience-logo--padded img { inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); }
     .experience-logo:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
-    @media (max-width: 760px) { .experience-entry { gap: .9rem; } .experience-logo { width: 84px; height: 84px; padding: 9px; } }
+    @media (max-width: 760px) { .experience-entry { gap: .9rem; } .experience-logo { width: 80px; height: 80px; } .experience-logo--padded img { inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); } }
     @media (max-width: 360px) { .experience-entry { grid-template-columns: minmax(0, 1fr); } .experience-logo { justify-self: start; } }
   </style>
   <link rel="stylesheet" href="styles.css?v=20260804-3" />
@@ -253,7 +254,7 @@
                   <p>Embedded Software Automation &amp; Product Assurance · Software Architecture and Infrastructure.</p>
                   <p>Starting May 24, 2027, with a focus on embedded software automation, testing, validation, and software quality.</p>
                 </div>
-                <a class="experience-logo" href="https://www.cummins.com/" target="_blank" rel="noopener noreferrer" aria-label="Cummins website">
+                <a class="experience-logo experience-logo--padded" href="https://www.cummins.com/" target="_blank" rel="noopener noreferrer" aria-label="Cummins website">
                   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Cummins_logo.svg/500px-Cummins_logo.svg.png" alt="Cummins logo" width="500" height="505" loading="lazy" decoding="async" />
                 </a>
               </div>
@@ -263,7 +264,7 @@
               <div class="experience-entry">
                 <div class="experience-copy"><h3>M.S. Computer Engineering</h3><p>Virginia Tech</p><p>Incoming graduate student focused on embedded systems, firmware, computer systems, and hardware/software integration.</p></div>
                 <a class="experience-logo" href="https://www.vt.edu/" target="_blank" rel="noopener noreferrer" aria-label="Virginia Tech website">
-                  <img src="https://brand.vt.edu/content/brand_vt_edu/en/licensing/university-trademarks/_jcr_content/content/vtmulticolumn/vt-items_1/adaptiveimage.transform/m-medium/image.png" alt="Virginia Tech logo" loading="lazy" decoding="async" />
+                  <img src="https://media.licdn.com/dms/image/v2/C510BAQGEnHJ3Ojm1Jg/company-logo_200_200/company-logo_200_200/0/1631375884273?e=2147483647&amp;v=beta&amp;t=sNWt-u-fITtn-wqGvWWdK72NW0qpE3DgBhPCi4PRWcs" alt="Virginia Tech logo" referrerpolicy="no-referrer" loading="lazy" decoding="async" />
                 </a>
               </div>
             </article>
@@ -272,7 +273,7 @@
               <div class="experience-entry">
                 <div class="experience-copy"><h3>Research Assistant</h3><p>Oral Roberts University</p><p>Deep-learning experiments, validation, troubleshooting, technical figures, documentation, Linux, SLURM, and HPC workflows.</p></div>
                 <a class="experience-logo" href="https://oru.edu/" target="_blank" rel="noopener noreferrer" aria-label="Oral Roberts University website">
-                  <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Oral_Roberts_University_logo.png" alt="Oral Roberts University logo" loading="lazy" decoding="async" />
+                  <img src="https://media.licdn.com/dms/image/v2/C4D0BAQEvzt4dbgeylQ/company-logo_200_200/company-logo_200_200/0/1630557059077/oral_roberts_university_logo?e=2147483647&amp;v=beta&amp;t=8u3gaqnyOZ0Nxex9UEXUlsiqvDpxzdEAceefNVlgGzg" alt="Oral Roberts University logo" referrerpolicy="no-referrer" loading="lazy" decoding="async" />
                 </a>
               </div>
             </article>
@@ -281,7 +282,7 @@
               <div class="experience-entry">
                 <div class="experience-copy"><h3>Teaching Assistant</h3><p>Oral Roberts University</p><p>Support instruction and assessment for physics and engineering courses through technical review and clear feedback.</p></div>
                 <a class="experience-logo" href="https://oru.edu/" target="_blank" rel="noopener noreferrer" aria-label="Oral Roberts University website">
-                  <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Oral_Roberts_University_logo.png" alt="Oral Roberts University logo" loading="lazy" decoding="async" />
+                  <img src="https://media.licdn.com/dms/image/v2/C4D0BAQEvzt4dbgeylQ/company-logo_200_200/company-logo_200_200/0/1630557059077/oral_roberts_university_logo?e=2147483647&amp;v=beta&amp;t=8u3gaqnyOZ0Nxex9UEXUlsiqvDpxzdEAceefNVlgGzg" alt="Oral Roberts University logo" referrerpolicy="no-referrer" loading="lazy" decoding="async" />
                 </a>
               </div>
             </article>
@@ -289,7 +290,7 @@
               <span>2025 — 2026</span>
               <div class="experience-entry">
                 <div class="experience-copy"><h3>Electrical Integration Engineer</h3><p>ORU Formula SAE</p><p>Paddle-shifting controls, ignition troubleshooting, wiring, ECU and sensor interfaces, vehicle electrical integration, and documentation.</p></div>
-                <a class="experience-logo" href="https://www.fsaeonline.com/" target="_blank" rel="noopener noreferrer" aria-label="Formula SAE website">
+                <a class="experience-logo experience-logo--padded" href="https://www.fsaeonline.com/" target="_blank" rel="noopener noreferrer" aria-label="Formula SAE website">
                   <img src="https://images.squarespace-cdn.com/content/v1/589eb4e9e58c624794e2e221/1486807610277-94OGYUEY6GWTRNHQQT1H/FSAE.png" alt="Formula SAE logo" loading="lazy" decoding="async" />
                 </a>
               </div>
@@ -299,7 +300,7 @@
               <div class="experience-entry">
                 <div class="experience-copy"><h3>B.S. Computer Engineering</h3><p>Oral Roberts University · GPA 3.86</p><p>Minor in Computer Information Technology.</p></div>
                 <a class="experience-logo" href="https://oru.edu/" target="_blank" rel="noopener noreferrer" aria-label="Oral Roberts University website">
-                  <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Oral_Roberts_University_logo.png" alt="Oral Roberts University logo" loading="lazy" decoding="async" />
+                  <img src="https://media.licdn.com/dms/image/v2/C4D0BAQEvzt4dbgeylQ/company-logo_200_200/company-logo_200_200/0/1630557059077/oral_roberts_university_logo?e=2147483647&amp;v=beta&amp;t=8u3gaqnyOZ0Nxex9UEXUlsiqvDpxzdEAceefNVlgGzg" alt="Oral Roberts University logo" referrerpolicy="no-referrer" loading="lazy" decoding="async" />
                 </a>
               </div>
             </article>
