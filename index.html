@@ -30,6 +30,8 @@
     .experience-logo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; }
     .experience-logo--padded img { inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); }
     .experience-logo:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+    .experience-bullets { margin: .5rem 0 0; padding-left: 1.2rem; list-style: disc; color: var(--muted); }
+    .experience-bullets li { margin: .35rem 0; }
     @media (max-width: 760px) { .experience-entry { gap: .9rem; } .experience-logo { width: 80px; height: 80px; } .experience-logo--padded img { inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); } }
     @media (max-width: 360px) { .experience-entry { grid-template-columns: minmax(0, 1fr); } .experience-logo { justify-self: start; } }
   </style>
@@ -196,10 +198,13 @@
                 <div class="experience-copy">
                   <h3>Electrical Integration Engineer</h3>
                   <p>ORU Formula SAE · Project Lazarus</p>
-                  <p>Designed and developed an Arduino-based C++ paddle-shifting controller for the Suzuki GSX-R600 sequential transmission, integrating PWM H-bridge motor control, linear actuator position feedback, clutch interlocks, input debounce, shift lockout timing, and movement timeout protection.</p>
-                  <p>Conducted bench and vehicle-level testing using an oscilloscope to diagnose unintended double shifts at high engine speeds. Refined firmware timing and verified one shift per command after the fix.</p>
-                  <p>Contributed to ignition-system troubleshooting, restoring ECU ignition recognition and fuel-pump priming. Worked with the electrical team on vehicle wiring, ECU and sensor interfaces, relays, shutdown safety circuits, harness installation, and technical documentation.</p>
-                  <p>Continued advising the succeeding Formula SAE team on electrical integration and troubleshooting during Fall 2026.</p>
+                  <ul class="experience-bullets">
+                    <li>Designed and developed an Arduino-based C++ paddle-shifting controller for the Suzuki GSX-R600 sequential transmission, integrating PWM H-bridge motor control, linear actuator position feedback, clutch interlocks, input debounce, shift lockout timing, and movement timeout protection.</li>
+                    <li>Conducted bench and vehicle-level testing using an oscilloscope to diagnose unintended double shifts at high engine speeds. Refined firmware timing and verified one shift per command after the fix.</li>
+                    <li>Contributed to ignition-system troubleshooting, restoring ECU ignition recognition and fuel-pump priming.</li>
+                    <li>Worked with the electrical team on vehicle wiring, ECU and sensor interfaces, relays, shutdown safety circuits, harness installation, and technical documentation.</li>
+                    <li>Continued advising the succeeding Formula SAE team on electrical integration and troubleshooting during Fall 2026.</li>
+                  </ul>
                 </div>
                 <a class="experience-logo experience-logo--padded" href="https://www.fsaeonline.com/" target="_blank" rel="noopener noreferrer" aria-label="Formula SAE website">
                   <img src="https://images.squarespace-cdn.com/content/v1/589eb4e9e58c624794e2e221/1486807610277-94OGYUEY6GWTRNHQQT1H/FSAE.png" alt="Formula SAE logo" loading="lazy" decoding="async" />
